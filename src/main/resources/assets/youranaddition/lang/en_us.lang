@@ -1,0 +1,20 @@
+youranaddition.name=Youran Addition
+
+toughasnails.temperature.modifier.player_state=Sprinting
+toughasnails.temperature.modifier.equilibrium=Equilibrium
+toughasnails.temperature.modifier.climatisation=Climatisation
+toughasnails.temperature.modifier.altitude=Altitude
+toughasnails.temperature.modifier.armor=Armor
+toughasnails.temperature.modifier.biome=Biome Temperature
+toughasnails.temperature.modifier.object_proximity=Nearby Blocks
+toughasnails.temperature.modifier.weather.wet=Wet
+toughasnails.temperature.modifier.weather.snow=Snow
+toughasnails.temperature.modifier.time=Time
+toughasnails.temperature.modifier.season=Season
+toughasnails.temperature.modifier.fluid=Fluid
+
+toughasnails.stat_table.target=Target
+toughasnails.stat_table.rate=Rate
+
+toughasnails.stat_table.row.gradient=Gradient
+toughasnails.stat_table.row.extremity=Extremity

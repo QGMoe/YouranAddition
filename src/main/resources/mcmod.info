@@ -1,0 +1,18 @@
+[
+{
+  "modid": "youranaddition",
+  "name": "Youran Addition",
+  "description": "这是悠然服务器的附加模组。",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "https://www.youranserver.top",
+  "updateUrl": "",
+  "authorList": ["QiguaiAAAA"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": [
+    "toughasnails"
+  ]
+}
+]

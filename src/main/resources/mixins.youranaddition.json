@@ -1,0 +1,24 @@
+{
+  "package": "top.qiguaiaaaa.youranaddition.mixin",
+  "required": true,
+  "compatibilityLevel": "JAVA_8",
+  "setSourceFile": true,
+  "refmap": "mixins.youranaddition.refmap.json",
+  "mixins": [
+    "MixinBlockStateUtils",
+    "TestMixin",
+    "temperature.MixinTemperatureDebugger",
+    "temperature.MixinTemperatureHandler",
+    "temperature.MixinTemperatureScale",
+    "temperature.MixinTileEntityTemperatureSpread",
+    "temperature.block.MixinTANModBlocks",
+    "temperature.item.MixinTANModItems",
+    "temperature.modifier.MixinContext",
+    "temperature.modifier.MixinExternalModifier",
+    "temperature.modifier.MixinWeatherModifier"
+  ],
+  "client": [
+    "temperature.MixinTemperatureStatTableHandler",
+    "temperature.MixinYouranTemperatureOverlayHandler"
+  ]
+}
